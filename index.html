@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>HA.1342</title>
+  </head>
+  <body>
+    <main>
+      <div class="ana">
+        <!-- ev 1 -->
+        <div class="ev1 ortakev">
+          <div id="el1" class="el">
+            <!-- snc -->
+            <input type="text" placeholder="sonuç..." id="sonucyaz" />
+          </div>
+          <div id="el2" class="el">
+            <!-- sil -->
+            <input type="button" value="C" onclick="clearInput()" />
+          </div>
+        </div>
+
+        <!-- ev 2 -->
+        <div class="ev2 ortakev">
+          <div id="el3" class="el">
+            <!-- 1 -->
+            <input type="button" value="1" id="bir" onclick="sayi1()" />
+          </div>
+          <div id="el4" class="el">
+            <!-- 2 -->
+            <input type="button" value="2" id="iki" onclick="sayi2()" />
+          </div>
+          <div id="el5" class="el">
+            <!-- 3 -->
+            <input type="button" value="3" id="uc" onclick="sayi3()" />
+          </div>
+          <div id="el6" class="el">
+            <!-- / -->
+            <input type="button" value="/" id="bol" onclick="bol()" />
+          </div>
+        </div>
+
+        <!-- ev 3 -->
+        <div class="ev3 ortakev">
+          <div id="el7" class="el">
+            <!-- 4 -->
+            <input type="button" value="4" id="dort" onclick="sayi4()" />
+          </div>
+          <div id="el8" class="el">
+            <!-- 5 -->
+            <input type="button" value="5" id="bes" onclick="sayi5()" />
+          </div>
+          <div id="el9" class="el">
+            <!-- 6 -->
+            <input type="button" value="6" id="alti" onclick="sayi6()" />
+          </div>
+          <div id="el10" class="el">
+            <!-- * -->
+            <input type="button" value="*" id="carp" onclick="carp()" />
+          </div>
+        </div>
+
+        <!-- ev 4 -->
+        <div class="ev4 ortakev">
+          <div id="el11" class="el">
+            <!-- 7 -->
+            <input type="button" value="7" onclick="sayi7()" />
+          </div>
+          <div id="el12" class="el">
+            <!-- 8 -->
+            <input type="button" value="8" onclick="sayi8()" />
+          </div>
+          <div id="el13" class="el">
+            <!-- 9 -->
+            <input type="button" value="9" onclick="sayi9()" />
+          </div>
+          <div id="el14" class="el">
+            <!-- - -->
+            <input type="button" value="-" onclick="cikar()" />
+          </div>
+        </div>
+
+        <!-- ev 5 -->
+        <div class="ev5 ortakev">
+          <div id="el15" class="el acilsec">
+            <!-- 0 -->
+            <input type="button" value="0" onclick="sayi0()" />
+          </div>
+          <div id="el16" class="el acilsec">
+            <!-- hesapla -->
+            <input type="button" value="hesapla" onclick="hesapla()" />
+          </div>
+          <div id="el17" class="el acilsec">
+            <!-- + -->
+            <input type="button" value="+" onclick="topla()" />
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>
